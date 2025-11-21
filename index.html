@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-Benz | The Future of Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <div id="canvas-container"></div>
+
+    <nav class="navbar">
+        <div class="logo">Mercedes-Benz</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#model-eqs">EQS</a>
+                <a href="#model-amg">AMG GT</a>
+                <a href="#model-g">G-Class</a>
+                <a href="#model-s">S-Class</a>
+                <a href="#booking">Book</a>
+            </div>
+            <button class="btn-primary"
+                onclick="document.getElementById('booking').scrollIntoView({behavior: 'smooth'})">Book Test
+                Drive</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">The Future <br> of Luxury</h1>
+            <p class="hero-subtitle">Experience the ultimate fusion of performance and elegance.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Explore Models</button>
+                <button class="btn-secondary">Watch Video</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="feature-card glass">
+            <div class="icon">⚡</div>
+            <h3>Electric Performance</h3>
+            <p>0-60 mph in 2.9s with zero emissions.</p>
+        </div>
+        <div class="feature-card glass">
+            <div class="icon">🧠</div>
+            <h3>AI Interface</h3>
+            <p>MBUX Hyperscreen with intuitive AI.</p>
+        </div>
+        <div class="feature-card glass">
+            <div class="icon">🛡️</div>
+            <h3>Safety First</h3>
+            <p>Next-gen autonomous driving assistance.</p>
+        </div>
+    </section>
+
+    <!-- Model Showcase: EQS -->
+    <section id="model-eqs" class="model-section">
+        <div class="model-content">
+            <div class="model-badge">ELECTRIC LUXURY</div>
+            <h2 class="model-title">Mercedes-EQS</h2>
+            <p class="model-description">The pinnacle of electric luxury. Experience the future of sustainable
+                performance with cutting-edge technology.</p>
+            <div class="model-specs">
+                <div class="spec-item">
+                    <div class="spec-value">478 mi</div>
+                    <div class="spec-label">Range</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">3.4s</div>
+                    <div class="spec-label">0-60 MPH</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">516 HP</div>
+                    <div class="spec-label">Power</div>
+                </div>
+            </div>
+            <button class="btn-primary">Configure EQS</button>
+        </div>
+        <div class="model-visual">
+            <div class="model-circle">
+                <img src="images/eqs.png" alt="Mercedes EQS" class="model-car-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Showcase: AMG GT -->
+    <section id="model-amg" class="model-section reverse">
+        <div class="model-visual">
+            <div class="model-circle amg">
+                <img src="images/amg.png" alt="Mercedes AMG GT" class="model-car-image">
+            </div>
+        </div>
+        <div class="model-content">
+            <div class="model-badge">PERFORMANCE</div>
+            <h2 class="model-title">AMG GT 63 S</h2>
+            <p class="model-description">Raw power meets refined elegance. The AMG GT delivers an exhilarating driving
+                experience with uncompromising performance.</p>
+            <div class="model-specs">
+                <div class="spec-item">
+                    <div class="spec-value">630 HP</div>
+                    <div class="spec-label">Power</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">3.1s</div>
+                    <div class="spec-label">0-60 MPH</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">196 mph</div>
+                    <div class="spec-label">Top Speed</div>
+                </div>
+            </div>
+            <button class="btn-primary">Configure AMG</button>
+        </div>
+    </section>
+
+    <!-- Model Showcase: G-Class -->
+    <section id="model-g" class="model-section">
+        <div class="model-content">
+            <div class="model-badge">ICONIC SUV</div>
+            <h2 class="model-title">G-Class</h2>
+            <p class="model-description">A legend reimagined. The G-Class combines timeless design with modern luxury
+                and unmatched off-road capability.</p>
+            <div class="model-specs">
+                <div class="spec-item">
+                    <div class="spec-value">416 HP</div>
+                    <div class="spec-label">Power</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">100%</div>
+                    <div class="spec-label">Gradient</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">27.6"</div>
+                    <div class="spec-label">Wading Depth</div>
+                </div>
+            </div>
+            <button class="btn-primary">Configure G-Class</button>
+        </div>
+        <div class="model-visual">
+            <div class="model-circle g-class">
+                <img src="images/gclass.png" alt="Mercedes G-Class" class="model-car-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Showcase: S-Class -->
+    <section id="model-s" class="model-section reverse">
+        <div class="model-visual">
+            <div class="model-circle s-class">
+                <img src="images/sclass.png" alt="Mercedes S-Class" class="model-car-image">
+            </div>
+        </div>
+        <div class="model-content">
+            <div class="model-badge">EXECUTIVE LUXURY</div>
+            <h2 class="model-title">S-Class</h2>
+            <p class="model-description">The pinnacle of automotive luxury. The S-Class sets the standard for comfort,
+                technology, and prestige in the executive sedan segment.</p>
+            <div class="model-specs">
+                <div class="spec-item">
+                    <div class="spec-value">496 HP</div>
+                    <div class="spec-label">Power</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">4.3s</div>
+                    <div class="spec-label">0-60 MPH</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">5-Star</div>
+                    <div class="spec-label">Safety</div>
+                </div>
+            </div>
+            <button class="btn-primary">Configure S-Class</button>
+        </div>
+    </section>
+
+    <!-- Booking Appointment Section -->
+    <section id="booking" class="booking-section">
+        <div class="booking-container">
+            <div class="booking-header">
+                <h2 class="booking-title">Book Appointment</h2>
+                <p class="booking-subtitle">Schedule your test drive or consultation with our experts</p>
+            </div>
+            <form class="booking-form">
+                <div class="form-group">
+                    <label for="full-name">Full Name *</label>
+                    <input type="text" id="full-name" name="full-name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" required>
+                </div>
+                <div class="form-group">
+                    <label for="model">Preferred Model *</label>
+                    <select id="model" name="model" required>
+                        <option value="">Select a model</option>
+                        <option value="eqs">Mercedes-EQS</option>
+                        <option value="amg">AMG GT 63 S</option>
+                        <option value="g-class">G-Class</option>
+                        <option value="s-class">S-Class</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Preferred Time *</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+                <div class="form-group full-width">
+                    <label for="message">Additional Message</label>
+                    <textarea id="message" name="message"
+                        placeholder="Tell us about your preferences or any questions you have..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Book Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Mercedes-Benz. All rights reserved.</p>
+    </footer>
+
+    <div class="scroll-indicator"></div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
